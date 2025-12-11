@@ -1,0 +1,23 @@
+
+  Id     Duration CommandLine
+  --     -------- -----------
+   1        0.006 pwd
+   2        0.003 cd ~
+   3        0.002 cd Desktop/
+   4        0.080 ls -latr ; mkdir cs149 ; cd cs149
+   5        0.220 git init
+   6        0.091 git remote add origin https://github.com/d2blepeace/x/cs149.git
+   7        0.079 git config --global user.email "nguyenhoathai.nht@gmail.com"
+   8        0.083 git config --global user.name "thai_nguyen"
+   9        0.021 mkdir WS_bonus
+  10        0.016 cd WS_bonus
+  11        0.080 git add .
+  12        0.261 wget -0 out.pdf https://tinyurl.com/yy94jltt
+  13        4.178 winget install GnuWin32.Wget…
+
+  18        0.012 ls -latr
+  19        0.019 ls
+  20        0.217 wget -O out.pdf https://tinyurl.com/yy94jltt
+  21        0.401 iwr "https://tinyurl.com/yy94jltt" -OutFile out.pdf…
+  22        0.007 ls
+
